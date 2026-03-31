@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercurio</title>
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head> 
+<body>
+<div class="container">
+  <video src="galaxy.mp4" class="back-vid" autoplay loop muted playsinline></video>
+
+  <header>
+    <h1 class="logo"><img src="uacj.png" alt="uacj"></h1>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="mercurio.html">PLANETAS</a>
+      <a href="datos.html">DATOS</a>
+      <a href="comentarios.html">COMENTARIOS</a>
+    </nav>
+    <button class="btn-signing">Ingresar</button>
+  </header>
+
+  <div class="planet-nav">
+    <a data-aos="fade-down" data-aos-duration="1000" href="mercurio.html">Mercurio</a>
+    <a data-aos="fade-down" data-aos-duration="1200" href="venus.html">Venus</a>
+    <a data-aos="fade-down" data-aos-duration="1400" href="tierra.html">Tierra</a>
+    <a data-aos="fade-down" data-aos-duration="1600" href="marte.html">Marte</a>
+    <a data-aos="fade-down" data-aos-duration="1800" href="jupiter.html">Júpiter</a>
+    <a data-aos="fade-down" data-aos-duration="2000" href="saturno.html">Saturno</a>
+    <a data-aos="fade-down" data-aos-duration="2200" href="urano.html">Urano</a>
+    <a data-aos="fade-down" data-aos-duration="2400" href="neptuno.html">Neptuno</a>
+  </div>
+
+  <div class="audio-wrapper">
+    <audio id="bg-music" loop autoplay>
+        <source src="mercurio.mp3" type="audio/mp3"> 
+    </audio>
+
+    <input type="checkbox" id="checkboxInput">
+    <label for="checkboxInput" class="toggleSwitch">
+      <div class="speaker">
+        <svg xmlns="http://www.w3.org/2000/svg" version="1.0" viewBox="0 0 75 75">
+          <path d="M39.389,13.769 L22.235,28.606 L6,28.606 L6,47.699 L21.989,47.699 L39.389,62.75 L39.389,13.769z" style="stroke:#fff;stroke-width:5;stroke-linejoin:round;fill:#fff;"></path>
+          <path d="M48,27.6a19.5,19.5 0 0 1 0,21.4M55.1,20.5a30,30 0 0 1 0,35.6M61.6,14a38.8,38.8 0 0 1 0,48.6" style="fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round"></path>
+        </svg>
+      </div>
+      <div class="mute-speaker">
+        <svg version="1.0" viewBox="0 0 75 75" stroke="#fff" stroke-width="5">
+          <path d="m39,14-17,15H6V48H22l17,15z" fill="#fff" stroke-linejoin="round"></path>
+          <path d="m49,26 20,24m0-24-20,24" fill="#fff" stroke-linecap="round"></path>
+        </svg>
+      </div>
+    </label>
+  </div>
+
+  <div class="planet-container">
+    <!-- Mercurio -->
+    <section class="planet-slide active" id="mercury">
+      <div class="planet-content">
+        <spline-viewer 
+          url="https://prod.spline.design/UMcBdu68nXhKRMCA/scene.splinecode" data-aos="fade-down" data-aos-duration="2500">
+        </spline-viewer>
+        <div class="planet-text">
+          <h2 class="planet-title mercury-title" data-aos="fade-down" data-aos-duration="2500">MERCURIO</h2>
+          <p data-aos="fade-down" data-aos-duration="2500">El planeta más cercano al sol.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+
+<section class="extra-section">
+  <div class="container1 autoshow">
+    <div class="slider">
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/423257main_Shannahs_66_full/423257main_Shannahs_66_full~orig.jpg)">
+        <div class="content1">
+          <div class="name">Christopher Kraft</div>
+          <div class="description1">Christopher Kraft, director de vuelo durante el Proyecto Mercury, trabaja en su consola dentro del área de Control de Vuelo en Mercury Mission Control.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA17622/PIA17622~orig.jpg)">
+        <div class="content1">
+          <div class="name">Mercurio</div>
+          <div class="description1">Mercurio es el planeta más pequeño de nuestro sistema solar y el más cercano al Sol. 
+            Es sólo un poco más grande que la Luna de la Tierra. Desde la superficie de Mercurio, el Sol parecería más de tres veces más grande que visto desde la Tierra, 
+            y la luz del sol sería hasta siete veces más brillante.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA17386/PIA17386~orig.jpg)">
+        <div class="content1">
+          <div class="name">Superficie</div>
+          <div class="description1">La mayor parte de la superficie de Mercurio parecería de color marrón grisáceo para el ojo humano. 
+            Las rayas brillantes se llaman "rayos de cráter" Se forman cuando un asteroide o cometa golpea la superficie. 
+            La enorme cantidad de energía que se libera en un impacto de este tipo cava un gran agujero en el suelo y también aplasta una enorme cantidad de roca debajo del punto de impacto.
+             Parte de este material triturado es arrojado lejos del cráter y luego cae a la superficie, formando los rayos.
+              Las partículas finas de roca triturada son más reflectantes que los trozos grandes, por lo que los rayos parecen más brillantes. El entorno espacial
+             –impactos de polvo y partículas de viento solar– hace que los rayos se oscurezcan con el tiempo.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA11773/PIA11773~orig.jpg)">
+        <div class="content1">
+          <div class="name">Superficie</div>
+          <div class="description1">La superficie de Mercurio se parece a la de la Luna de la Tierra, m
+            arcada por muchos cráteres de impacto resultantes de colisiones con meteoroides y cometas. 
+            Los cráteres y elementos de Mercurio llevan el nombre de famosos artistas, músicos o autores fallecidos, entre ellos el autor infantil Dr. 
+            Seuss y el pionero de la danza Alvin Ailey.</div>
+        </div>
+      </div>
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA19247/PIA19247~orig.jpg)">
+        <div class="content1">
+          <div class="name">Temperaturas</div>
+          <div class="description1">Las temperaturas en Mercurio son extremas. 
+            Durante el día, las temperaturas en la superficie pueden alcanzar los 800 grados Fahrenheit (430 grados Celsius). 
+            Debido a que el planeta no tiene atmósfera para retener ese calor, 
+            las temperaturas nocturnas en la superficie pueden caer a menos 290 grados Fahrenheit (menos 180 grados Celsius).</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA12264/PIA12264~orig.jpg)">
+        <div class="content1">
+          <div class="name">Homónimo</div>
+          <div class="description1">Mercurio recibe su nombre apropiadamente del más rápido de los antiguos dioses romanos.</div>
+        </div>
+      </div> 
+
+      
+
+      <div class="buttons">
+        <button class="prev">←</button>
+        <button class="next">→</button>
+      </div>
+
+    </div> 
+  </div> 
+</section>
+
+<section class="video-section">
+  <h2 class="section-title">Más información</h2>
+  
+  <div class="card-container">
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">2016 Mercury Transit</div>
+    </div>
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">2016 Mercury Transit Timelapse</div>
+    </div>
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/ksc_072304_msgrinstruments/ksc_072304_msgrinstruments~orig.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">KSC-04-S-00258</div>
+    </div>
+  </div>
+  
+</section>
+
+
+
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.90/build/spline-viewer.js"></script>
+
+<script type="module" src="script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

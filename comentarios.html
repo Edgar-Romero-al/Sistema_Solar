@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neptuno</title>
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head> 
+<body>
+<div class="container">
+  <video src="galaxy.mp4" class="back-vid" autoplay loop muted playsinline></video>
+
+  <header>
+    <h1 class="logo"><img src="uacj.png" alt="uacj"></h1>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="mercurio.html">PLANETAS</a>
+      <a href="datos.html">DATOS</a>
+      <a href="comentarios.html">COMENTARIOS</a>
+    </nav>
+    <button class="btn-signing">Ingresar</button>
+  </header>
+
+<section class="comments-section" data-aos="fade-up">
+  <h2 class="section-title">Bitácora</h2>
+  
+  <div class="comment-form">
+    <input type="text" id="usernameInput" placeholder="Nombre del Astronauta" maxlength="20">
+    <textarea id="commentInput" placeholder="Escribe tu reporte o comentario aquí..." rows="3"></textarea>
+    <button id="addCommentBtn">Publicar Transmisión</button>
+  </div>
+
+  <div class="comments-list" id="commentsList">
+    </div>
+</section>
+
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.90/build/spline-viewer.js"></script>
+
+<script type="module" src="script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  
+</body>
+</html>

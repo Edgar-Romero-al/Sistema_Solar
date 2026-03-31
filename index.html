@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Solar | Inicio</title>
+  
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <spline-viewer class="spline-fondo" url="https://prod.spline.design/ZeURKAAyNf0YFRvS/scene.splinecode"></spline-viewer>
+  
+  <div class="spline-creditos-ocultar"></div> 
+
+  <div class="container">
+    
+    <header>
+        <h1 data-aos="fade-down" data-aos-duration="500" class="logo"><img src="uacj.png" alt="uacj"></h1>
+
+        <nav>
+            <a data-aos="fade-down" data-aos-duration="1000" href="index.html">INICIO</a>
+            <a data-aos="fade-down" data-aos-duration="1500" href="mercurio.html">PLANETAS</a>
+            <a data-aos="fade-down" data-aos-duration="2000" href="datos.html">DATOS</a>
+            <a data-aos="fade-down" data-aos-duration="2500" href="comentarios.html">COMENTARIOS</a>
+        </nav>
+
+        <button id="clock" data-aos="fade-down" data-aos-duration="2500"></button>
+    </header>
+
+
+    <main>
+    <div class="content">
+        <h1 data-aos="fade-down" data-aos-duration="1000">EL SISTEMA SOLAR</h1>
+            
+            <p data-aos="fade-down" data-aos-duration="1000" class="description">
+                 En la oscuridad del universo, los planetas orbitan en silencio. 
+                 Este viaje digital te invita a contemplar su danza eterna bajo la luz del Sol.
+            </p>    
+
+        <div data-aos="fade-down" data-aos-duration="1500" class="tag-box">
+             <a href="mercurio.html" data-aos="fade-down" data-aos-duration="1500" class="tag">Explorar</a>
+        </div>
+    </div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    // Inicializa el observador de intersección para disparar animaciones al hacer scroll
+    AOS.init();
+  </script>
+
+  <script>
+    function updateClock() {
+      // Instancia del objeto Date para obtener la hora del sistema del cliente
+      const now = new Date();
+      
+      // Formateo de cadenas: padStart(2, "0") asegura formato "HH:MM:SS" (ej: 09:05:01)
+      const h = String(now.getHours()).padStart(2, "0");
+      const m = String(now.getMinutes()).padStart(2, "0");
+      const s = String(now.getSeconds()).padStart(2, "0");
+
+      // Inyección de texto en el DOM
+      document.getElementById("clock").textContent = `${h}:${m}:${s}`;
+    }
+
+    // Ejecución cíclica cada 1000ms (1 segundo) para mantener la hora actualizada
+    setInterval(updateClock, 1000);
+    // Llamada inmediata para evitar el retraso de 1 segundo en la primera carga
+    updateClock();
+  </script>
+
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.90/build/spline-viewer.js"></script>
+
+</body>
+</html>

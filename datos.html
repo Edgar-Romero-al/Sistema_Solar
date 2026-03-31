@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Base de Datos del Sistema Solar</title>
+  <link rel="stylesheet" href="style2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head> 
+<body>
+
+<div class="container">
+  <video src="galaxy.mp4" class="back-vid" autoplay loop muted playsinline></video>
+
+  <header>
+    <h1 class="logo"><img src="uacj.png" alt="uacj"></h1>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="mercurio.html">PLANETAS</a>
+      <a href="datos.html">DATOS</a>
+      <a href="comentarios.html">COMENTARIOS</a>
+    </nav>
+    <button class="btn-signing">Ingresar</button>
+  </header>
+
+  <div class="database-container">
+    
+    <div class="search-header" data-aos="fade-down">
+      <h2 class="db-title">BASE DE DATOS</h2>
+      <p class="db-subtitle">Busca planetas, tipos, lunas o datos específicos.</p>
+      
+      <div class="search-bar-wrapper">
+        <input type="text" id="searchInput" placeholder="Escribe aquí... (Ej: Marte, Gas, Anillos)">
+        <span class="search-icon">🔍</span>
+      </div>
+    </div>
+
+    <div class="data-grid" id="dataGrid">
+
+      <div class="data-card" data-keywords="mercurio roca pequeño sol calor crateres">
+        <div class="card-line line-mercury"></div>
+        <h3>MERCURIO</h3>
+        <div class="card-stats">
+          <span>Tipo: Rocoso</span>
+          <span>Lunas: 0</span>
+        </div>
+        <p class="card-desc">El planeta más pequeño y cercano al Sol. A pesar de esto, no es el más caliente.</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://solarsystem.nasa.gov/planets/mercury" target="_blank">NASA: Mercury Overview</a>
+          <a href="https://science.nasa.gov/mercury/" target="_blank">NASA: Mercury</a>
+        </div>
+      </div>
+
+      <div class="data-card" data-keywords="venus roca caliente volcanes acido brillo">
+        <div class="card-line line-venus"></div>
+        <h3>VENUS</h3>
+        <div class="card-stats">
+          <span>Tipo: Rocoso</span>
+          <span>Lunas: 0</span>
+        </div>
+        <p class="card-desc">El objeto más brillante en el cielo después de la Luna. Su atmósfera atrapa el calor (Efecto invernadero).</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://science.nasa.gov/venus/" target="_blank">NASA: Venus</a>
+          <a href="https://science.nasa.gov/venus/venus-facts/" target="_blank">NASA: Venus Facts</a>
+        </div>
+      </div>
+
+      <div class="data-card" data-keywords="tierra vida agua azul humano casa">
+        <div class="card-line line-earth"></div>
+        <h3>TIERRA</h3>
+        <div class="card-stats">
+          <span>Tipo: Rocoso</span>
+          <span>Lunas: 1</span>
+        </div>
+        <p class="card-desc">Nuestro hogar. El único lugar conocido hasta ahora donde existe vida compleja y agua líquida.</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://science.nasa.gov/earth/" target="_blank">NASA: Earth</a>
+          <a href="https://science.nasa.gov/earth/facts/" target="_blank">NASA: Earth Facts</a>
+        </div>
+      </div>
+
+      <div class="data-card" data-keywords="marte rojo rover fobos deimos oxido">
+        <div class="card-line line-mars"></div>
+        <h3>MARTE</h3>
+        <div class="card-stats">
+          <span>Tipo: Rocoso</span>
+          <span>Lunas: 2</span>
+        </div>
+        <p class="card-desc">El planeta rojo. Lleno de óxido de hierro. Hogar del Monte Olimpo, el volcán más grande.</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://science.nasa.gov/mars/" target="_blank">NASA: Mars</a>
+          <a href="https://science.nasa.gov/mars/facts/" target="_blank">NASA: Mars Facts</a>
+        </div>
+      </div>
+
+      <div class="data-card" data-keywords="jupiter gigante gas mancha roja grande lunas europa">
+        <div class="card-line line-jupiter"></div>
+        <h3>JÚPITER</h3>
+        <div class="card-stats">
+          <span>Tipo: Gigante Gas</span>
+          <span>Lunas: 79+</span>
+        </div>
+        <p class="card-desc">El rey de los planetas. Es tan grande que todos los demás planetas cabrían dentro de él.</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://science.nasa.gov/jupiter/" target="_blank">NASA: Jupiter</a>
+          <a href="https://science.nasa.gov/jupiter/jupiter-facts/" target="_blank">NASA: Jupiter Facts</a>
+        </div>
+      </div>
+
+      <div class="data-card" data-keywords="saturno anillos gas titan hermoso joyas">
+        <div class="card-line line-saturn"></div>
+        <h3>SATURNO</h3>
+        <div class="card-stats">
+          <span>Tipo: Gigante Gas</span>
+          <span>Lunas: 82+</span>
+        </div>
+        <p class="card-desc">Famoso por su espectacular sistema de anillos hechos de hielo y roca.</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://science.nasa.gov/saturn/" target="_blank">NASA: Saturn</a>
+          <a href="https://science.nasa.gov/saturn/facts/" target="_blank">NASA: Saturn Facts</a>
+        </div>
+      </div>
+
+      <div class="data-card" data-keywords="urano hielo azul anillos inclinado frio">
+        <div class="card-line line-uranus"></div>
+        <h3>URANO</h3>
+        <div class="card-stats">
+          <span>Tipo: Gigante Hielo</span>
+          <span>Lunas: 27</span>
+        </div>
+        <p class="card-desc">El gigante de hielo que rota de lado. Tiene una atmósfera fría y ventosa.</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://science.nasa.gov/uranus/" target="_blank">NASA: Uranus</a>
+          <a href="https://science.nasa.gov/uranus/facts/" target="_blank">NASA: Uranus Facts</a>
+        </div>
+      </div>
+
+      <div class="data-card" data-keywords="neptuno azul viento frio lejano oscuro">
+        <div class="card-line line-neptune"></div>
+        <h3>NEPTUNO</h3>
+        <div class="card-stats">
+          <span>Tipo: Gigante Hielo</span>
+          <span>Lunas: 14</span>
+        </div>
+        <p class="card-desc">El más lejano (oficialmente). Oscuro, frío y azotado por vientos supersónicos.</p>
+        <div class="card-sources">
+          <small>FUENTES / REFERENCIAS:</small>
+          <a href="https://science.nasa.gov/neptune/" target="_blank">NASA: Neptune</a>
+          <a href="https://science.nasa.gov/neptune/neptune-facts/" target="_blank">NASA: Neptune Facts</a>
+        </div>
+      </div>
+
+    </div> </div> </div>
+
+<script type="module" src="script.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

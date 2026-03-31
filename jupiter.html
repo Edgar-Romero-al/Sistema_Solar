@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jupiter</title>
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head> 
+<body>
+<div class="container">
+  <video src="galaxy.mp4" class="back-vid" autoplay loop muted playsinline></video>
+
+  <header>
+    <h1 class="logo"><img src="uacj.png" alt="uacj"></h1>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="mercurio.html">PLANETAS</a>
+      <a href="datos.html">DATOS</a>
+      <a href="comentarios.html">COMENTARIOS</a>
+    </nav>
+    <button class="btn-signing">Ingresar</button>
+  </header>
+
+  <div class="planet-nav">
+    <a  href="mercurio.html">Mercurio</a>
+    <a  href="venus.html">Venus</a>
+    <a  href="tierra.html">Tierra</a>
+    <a  href="marte.html">Marte</a>
+    <a  href="jupiter.html">Júpiter</a>
+    <a  href="saturno.html">Saturno</a>
+    <a  href="urano.html">Urano</a>
+    <a  href="neptuno.html">Neptuno</a>
+  </div>
+
+  <div class="audio-wrapper">
+    <audio id="bg-music" loop autoplay>
+        <source src="jupiter.mp3" type="audio/mp3"> 
+    </audio>
+
+    <input type="checkbox" id="checkboxInput">
+    <label for="checkboxInput" class="toggleSwitch">
+      <div class="speaker">
+        <svg xmlns="http://www.w3.org/2000/svg" version="1.0" viewBox="0 0 75 75">
+          <path d="M39.389,13.769 L22.235,28.606 L6,28.606 L6,47.699 L21.989,47.699 L39.389,62.75 L39.389,13.769z" style="stroke:#fff;stroke-width:5;stroke-linejoin:round;fill:#fff;"></path>
+          <path d="M48,27.6a19.5,19.5 0 0 1 0,21.4M55.1,20.5a30,30 0 0 1 0,35.6M61.6,14a38.8,38.8 0 0 1 0,48.6" style="fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round"></path>
+        </svg>
+      </div>
+      <div class="mute-speaker">
+        <svg version="1.0" viewBox="0 0 75 75" stroke="#fff" stroke-width="5">
+          <path d="m39,14-17,15H6V48H22l17,15z" fill="#fff" stroke-linejoin="round"></path>
+          <path d="m49,26 20,24m0-24-20,24" fill="#fff" stroke-linecap="round"></path>
+        </svg>
+      </div>
+    </label>
+  </div>
+
+  <div class="planet-container">
+ 
+    <section class="planet-slide active" id="jupiter">
+      <div class="planet-content">
+        <spline-viewer 
+          url="https://prod.spline.design/v0EvDILmXOSBGZr2/scene.splinecode" data-aos="fade-down" data-aos-duration="2500">
+        </spline-viewer>
+        <div class="planet-text">
+          <h2 class="planet-title jupiter-title" data-aos="fade-down" data-aos-duration="2500">JÚPITER</h2>
+          <p data-aos="fade-down" data-aos-duration="2500">El gigante gaseoso más grande de todos.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section class="extra-section">
+  <div class="container1 autoshow">
+    <div class="slider">
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA01527/PIA01527~orig.jpg)">
+        <div class="content1">
+          <div class="name">Potencial para la vida</div>
+          <div class="description1">El entorno de Júpiter probablemente no sea propicio para la vida tal como la conocemos. Las temperaturas,
+             presiones y materiales que caracterizan a este planeta son probablemente demasiado extremos y volátiles para que los organismos puedan adaptarse a ellos.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://science.nasa.gov/wp-content/uploads/2024/03/jupiter-marble-pia22946-16x9-1.jpg)">
+        <div class="content1">
+          <div class="name">Júpiter</div>
+          <div class="description1">Júpiter es un mundo de extremos. Es el planeta más grande de nuestro sistema solar – si fuera una capa hueca, 
+            podrían caber 1.000 Tierras en su interior. </div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA02879/PIA02879~orig.jpg)">
+        <div class="content1">
+          <div class="name">Tamaño</div>
+          <div class="description1">Con un radio de 43.440,7 millas (69.911 kilómetros), Júpiter es 11 veces más ancho que la Tierra. 
+            Si la Tierra fuera del tamaño de una uva, Júpiter sería casi tan grande como una pelota de baloncesto.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA02826/PIA02826~orig.jpg)">
+        <div class="content1">
+          <div class="name">Lunas</div>
+          <div class="description1">Con cuatro lunas grandes y muchas lunas más pequeñas, Júpiter forma una especie de sistema solar en miniatura.</div>
+        </div>
+      </div>
+
+        <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA02852/PIA02852~orig.jpg)">
+        <div class="content1">
+          <div class="name">Estructura</div>
+          <div class="description1">La composición de Júpiter es similar a la del Sol – principalmente hidrógeno y helio. 
+            En lo profundo de la atmósfera, la presión y la temperatura aumentan, comprimiendo el gas hidrógeno hasta convertirlo en líquido.</div>
+        </div>
+      </div>
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA24971/PIA24971~orig.jpg)">
+        <div class="content1">
+          <div class="name">Superficie</div>
+          <div class="description1">Como gigante gaseoso, Júpiter no tiene una superficie verdadera. El planeta está compuesto principalmente de gases y líquidos arremolinados.
+             Aunque una nave espacial no tendría dónde aterrizar en Júpiter, tampoco podría volar ilesa.</div>
+        </div>
+      </div>
+  
+
+  
+
+      
+      <div class="buttons">
+        <button class="prev">←</button>
+        <button class="next">→</button>
+      </div>
+
+    </div> 
+  </div> 
+</section>
+
+
+<section class="video-section">
+  <h2 class="section-title">Más información</h2>
+  
+  <div class="card-container">
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/GSFC_20130314_Jupiter_m11204_HotSpots/GSFC_20130314_Jupiter_m11204_HotSpots~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">Jupiter's Hot Spots</div>
+    </div>
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">Exploring Jupiter's Magnetic Field</div>
+    </div>
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/GSFC_20120313_Jupiter_m10927_Weather/GSFC_20120313_Jupiter_m10927_Weather~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">RATTLING JET STREAM ON JUPITER</div>
+    </div>
+  </div>
+  
+</section>
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.90/build/spline-viewer.js"></script>
+
+<script type="module" src="script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

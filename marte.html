@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marte</title>
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head> 
+<body>
+<div class="container">
+  <video src="galaxy.mp4" class="back-vid" autoplay loop muted playsinline></video>
+
+  <header>
+    <h1 class="logo"><img src="uacj.png" alt="uacj"></h1>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="mercurio.html">PLANETAS</a>
+      <a href="datos.html">DATOS</a>
+      <a href="comentarios.html">COMENTARIOS</a>
+    </nav>
+    <button class="btn-signing">Ingresar</button>
+  </header>
+
+  <div class="planet-nav">
+    <a  href="mercurio.html">Mercurio</a>
+    <a  href="venus.html">Venus</a>
+    <a  href="tierra.html">Tierra</a>
+    <a  href="marte.html">Marte</a>
+    <a  href="jupiter.html">Júpiter</a>
+    <a  href="saturno.html">Saturno</a>
+    <a  href="urano.html">Urano</a>
+    <a  href="neptuno.html">Neptuno</a>
+  </div>
+
+<div class="audio-wrapper">
+    <audio id="bg-music" loop autoplay>
+        <source src="marte.mp3" type="audio/mp3"> 
+    </audio>
+
+    <input type="checkbox" id="checkboxInput">
+    <label for="checkboxInput" class="toggleSwitch">
+      <div class="speaker">
+        <svg xmlns="http://www.w3.org/2000/svg" version="1.0" viewBox="0 0 75 75">
+          <path d="M39.389,13.769 L22.235,28.606 L6,28.606 L6,47.699 L21.989,47.699 L39.389,62.75 L39.389,13.769z" style="stroke:#fff;stroke-width:5;stroke-linejoin:round;fill:#fff;"></path>
+          <path d="M48,27.6a19.5,19.5 0 0 1 0,21.4M55.1,20.5a30,30 0 0 1 0,35.6M61.6,14a38.8,38.8 0 0 1 0,48.6" style="fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round"></path>
+        </svg>
+      </div>
+      <div class="mute-speaker">
+        <svg version="1.0" viewBox="0 0 75 75" stroke="#fff" stroke-width="5">
+          <path d="m39,14-17,15H6V48H22l17,15z" fill="#fff" stroke-linejoin="round"></path>
+          <path d="m49,26 20,24m0-24-20,24" fill="#fff" stroke-linecap="round"></path>
+        </svg>
+      </div>
+    </label>
+  </div>
+
+  <div class="planet-container">
+ 
+    <section class="planet-slide active" id="marte">
+      <div class="planet-content">
+        <spline-viewer 
+          url="https://prod.spline.design/xTchVj35Y3Gf7MMM/scene.splinecode" data-aos="fade-down" data-aos-duration="2500">
+        </spline-viewer>
+        <div class="planet-text">
+          <h2 class="planet-title marte-title" data-aos="fade-down" data-aos-duration="2500">MARTE</h2>
+          <p data-aos="fade-down" data-aos-duration="2500">El planeta rojo con huellas de antiguos ríos.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section class="extra-section">
+  <div class="container1 autoshow">
+    <div class="slider">
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA02006/PIA02006~orig.jpg)">
+        <div class="content1">
+          <div class="name">Superficie</div>
+          <div class="description1">Sus volcanes, cráteres de impacto, movimiento de la corteza terrestre y condiciones atmosféricas 
+            como tormentas de polvo han alterado el paisaje de Marte durante muchos años, creando algunas de las características topográficas más interesantes del sistema solar.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA05125/PIA05125~orig.jpg)">
+        <div class="content1">
+          <div class="name">Marte</div>
+          <div class="description1">Marte –el cuarto planeta desde el Sol– es un mundo polvoriento, frío y desértico con una atmósfera muy delgada. 
+            Este planeta dinámico tiene estaciones, casquetes polares, volcanes extintos, cañones y clima.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA15094/PIA15094~orig.jpg)">
+        <div class="content1">
+          <div class="name">Atmósfera</div>
+          <div class="description1">Marte tiene una atmósfera delgada compuesta principalmente de gases de dióxido de carbono, nitrógeno y argón. Para nuestros ojos, el cielo estaría brumoso y rojo debido al polvo suspendido en lugar del familiar tinte azul que vemos en la Tierra. 
+            La escasa atmósfera de Marte no ofrece mucha protección contra los impactos de objetos como meteoritos, asteroides y cometas.</div>
+        </div>
+      </div> 
+
+      <div class="item" style="background-image: url(https://science.nasa.gov/wp-content/uploads/2017/11/phobos-pia10368-1920x1200-1.jpg)">
+        <div class="content1">
+          <div class="name">Fobos</div>
+          <div class="description1">Fobos, la luna más interna y más grande, está llena de cráteres y tiene surcos profundos en su superficie. 
+            Se está moviendo lentamente hacia Marte y se estrellará contra el planeta o se desintegrará en unos 50 millones de años.</div>
+        </div>
+      </div>
+
+      <div class="item" style="background-image: url(https://science.nasa.gov/wp-content/uploads/2017/11/deimos-1920x1200-1.jpg)">
+        <div class="content1">
+          <div class="name">Deimos</div>
+          <div class="description1">Deimos es aproximadamente la mitad de grande que Fobos y orbita dos veces y media más lejos de Marte. Deimos, 
+            de forma extraña, está cubierto de tierra suelta que a menudo llena los cráteres de su superficie, lo que lo hace parecer más liso que Fobos, con sus marcas de viruela.</div>
+        </div>
+      </div>
+
+      <div class="item" style="background-image: url(https://images-assets.nasa.gov/image/PIA07929/PIA07929~orig.jpg)">
+        <div class="content1">
+          <div class="name">Exploración</div>
+          <div class="description1">Marte es uno de los cuerpos más explorados de nuestro sistema solar y es el único planeta al que hemos enviado exploradores para recorrer el paisaje alienígena. 
+            Las misiones de la NASA han encontrado mucha evidencia de que Marte era mucho más húmedo y cálido, 
+            con una atmósfera más espesa, hace miles de millones de años.</div>
+        </div>
+      </div>
+
+      
+      <div class="buttons">
+        <button class="prev">←</button>
+        <button class="next">→</button>
+      </div>
+      
+    </div> 
+  </div> 
+</section>
+
+<section class="video-section">
+  <h2 class="section-title">Más información</h2>
+  
+  <div class="card-container">
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/Mars%202020%20Perseverance%20Landing%20Coverage%20-%20Commentary/Mars%202020%20Perseverance%20Landing%20Coverage%20-%20Commentary~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">Mars 2020 Perseverance Landing Coverage with Commentary</div>
+    </div>
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/Mars%20-%20The%20Search%20Begins%20Documentary/Mars%20-%20The%20Search%20Begins%20Documentary~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">Mars-The Search Begins Documentary</div>
+    </div>
+    <div class="card">
+      <video src="https://images-assets.nasa.gov/video/GSFC_20140625_MAVEN_m11581_Mars/GSFC_20140625_MAVEN_m11581_Mars~small.mp4" loop playsinline class="card-video"></video>
+      <div class="card-overlay">Goddard Goes to Mars</div>
+    </div>
+  </div>
+  
+</section>
+
+
+
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.90/build/spline-viewer.js"></script>
+
+<script type="module" src="script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
